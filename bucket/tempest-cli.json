@@ -1,5 +1,5 @@
 {
-  "version": "3.18.3",
+  "version": "3.18.4",
   "description": "All-platform terminal emulator CLI: SSH, Telnet, RCON, FS, MCP server",
   "homepage": "https://gotempest.app",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://download.gotempest.app/cli/tempest-3.18.3-windows-x86_64.zip",
-      "hash": "050e0ed22219120784e1e5d0b57947d9f071fc010b520ad9f5939a28f6032590"
+      "url": "https://download.gotempest.app/cli/tempest-3.18.4-windows-x86_64.zip",
+      "hash": "3d35d15714312ba46025b2c7ea971b7cbd088b0c8334564c2df445f7cdc1a836"
     }
   },
   "bin": "tempest.exe",
