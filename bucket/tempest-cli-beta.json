@@ -1,0 +1,27 @@
+{
+  "version": "4.0.0",
+  "description": "All-platform terminal emulator CLI: SSH, Telnet, RCON, FS, MCP server",
+  "homepage": "https://gotempest.app",
+  "license": {
+    "identifier": "Proprietary",
+    "url": "https://gotempest.app/terms"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://download.gotempest.app/cli/beta/tempest-4.0.0-windows-x86_64.zip",
+      "hash": "dbac0bb17dccef3401849a9a02b955e2c5bb89d851e10a8176bd37e23487d3ef"
+    }
+  },
+  "bin": "tempest.exe",
+  "checkver": {
+    "url": "https://download.gotempest.app/cli/beta/latest.json",
+    "jsonpath": "$.version"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://download.gotempest.app/cli/beta/tempest-$version-windows-x86_64.zip"
+      }
+    }
+  }
+}
